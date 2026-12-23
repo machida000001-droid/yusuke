@@ -2,6 +2,7 @@ node_modules/
 dist/
 .vscode/
 
-# my-app and coagulant-app are now their own independent git repos
+# my-app (soon to be renamed 日常点検アプリ) and 凝集剤投与量計算ツール
+# are their own independent git repos
 my-app/
-coagulant-app/
+凝集剤投与量計算ツール/
