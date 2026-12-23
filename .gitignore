@@ -1,5 +1,7 @@
 node_modules/
 dist/
 .vscode/
-my-app/.vercel/
-coagulant-app/.vercel/
+
+# my-app and coagulant-app are now their own independent git repos
+my-app/
+coagulant-app/
