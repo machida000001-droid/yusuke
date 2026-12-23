@@ -1,3 +1,5 @@
 node_modules/
 dist/
 .vscode/
+my-app/.vercel/
+coagulant-app/.vercel/
